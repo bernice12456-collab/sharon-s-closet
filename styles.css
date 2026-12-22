@@ -122,3 +122,15 @@ button:hover {
 .terms-box p:last-child {
     margin-bottom: 0;
 }
+.brand-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.logo {
+  width: 130px;        /* adjust up or down if you want it bigger/smaller */
+  height: auto;
+  display: block;
+  margin: 0 auto;      /* centers the logo horizontally */
+}
+
